@@ -1,6 +1,6 @@
 # Sahil Pal
 
-**AI & Backend Systems Engineer** • Bengaluru, India  
+**AI & Backend Systems Engineer** • Maharshtra, India  
 [Portfolio](https://sahil-pal-portfolio-d147.vercel.app/) • [LinkedIn](https://linkedin.com/in/sahiilpal) • [Hugging Face](https://huggingface.co/saahilpal17) • [Email](mailto:sahil.sp.sp.2003@gmail.com)
 
 ---
