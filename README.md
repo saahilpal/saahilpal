@@ -1,70 +1,48 @@
 # Sahil Pal
 
-**AI & Backend Systems Engineer** • Maharshtra, India  
-[Portfolio](https://sahil-pal-portfolio-d147.vercel.app/) • [LinkedIn](https://linkedin.com/in/sahiilpal) • [Hugging Face](https://huggingface.co/saahilpal17) • [Email](mailto:sahil.sp.sp.2003@gmail.com)
+AI & Backend Systems Engineer · Maharashtra, India  
+[Portfolio](https://sahil-pal-portfolio-d147.vercel.app/) · [GitHub](https://github.com/saahilpal) · [LinkedIn](https://linkedin.com/in/sahiilpal) · [Hugging Face](https://huggingface.co/saahilpal17) · [Email](mailto:sahil.sp.sp.2003@gmail.com)
 
----
+I build backend systems, developer tools, and harnesses for AI coding agents. I prefer local-first execution, explicit invariants, and small codebases over cloud bloat.
 
-I build backend systems and AI applications. I love solving hard engineering problems and building fast, reliable software that actually works.
+## What I've Built
 
----
+### [Pilot](https://github.com/saahilpal/pilot)
+Zero-dependency Python (`3.11+`) multi-agent harness for Claude Code, Codex CLI, and Antigravity (`agy`).
+- Enforces a design-before-code state machine (`Discover -> Document -> Approve -> Build -> Verify -> Ship`) with human-only SHA-256 document approvals.
+- Isolates writes via `PreToolUse`/`PostToolUse` hooks, single-writer locks, `git worktree` sandboxes, and `tests/` write blocks for implementation agents.
+- Runs `pilot verify` in OS sandboxes (`sandbox-exec` on macOS, `bwrap` on Linux) with secret stripping and AST anti-slop checks (`150` tests passing, `1.0` mutation score on `pilot/security.py`).
 
-### 🛠️ What I've Built
+### [Synapse](https://github.com/saahilpal/synapse) *(Favorite)*
+Local, Git-aware AST code-graph and memory engine (CLI + MCP server) for AI coding agents.
+- Compresses codebases into typed Tree-sitter AST skeletons (`85.2%` token reduction) instead of dumping raw files into prompts.
+- Maps dirty Git lines to caller symbols and impacted tests, and ranks architectural hubs using Personalized PageRank.
+- Runs offline on SQLite WAL with persistent behavioral memory across agent turns (`863.8 ms` cold index on 206 files, `0.10–0.14 ms` warm cached search).
 
-#### [Synapse](https://github.com/saahilpal/synapse) *(Favorite)*
-> **Git-aware AST code-graph engine & Model Context Protocol (MCP) server for AI coding agents.**
+### [Disha AI](https://github.com/saahilpal/disha-ai)
+Voice and text lifestyle coach for hypertension and type-2 diabetes grounded in ICMR, NIN, and Ministry of Ayush clinical guidelines.
+- Streams full-duplex WebSocket audio with client-side Voice Activity Detection (VAD).
+- Uses an Aho-Corasick pattern matcher as a deterministic emergency breaker for clinical red flags before LLM generation.
+- Retrieves clinical meals and guidance from PostgreSQL (`pg_trgm` + `tsvector`) through a FastAPI backend behind NGINX.
 
-* **Tree-sitter AST Parsing:** Indexes symbols, call graphs, and definitions across repos, achieving **85.2% token context reduction** compared to dumping raw files into agent prompts.
-* **SQLite WAL + FTS5:** Sub-token full-text code search operating at **2.1 ms P95 latency**.
-* **Blast-Radius Centrality:** Recursive CTE graph traversal (**0.8 ms P95**) combined with Personalized PageRank to rank impacted files and functions before an agent writes a diff.
-* **Zero Cloud Footprint:** Runs 100% locally on device with zero external API calls or telemetry.
+### [RAG-DOCAnalyzer](https://github.com/saahilpal/RAG-DOCAnalyzer)
+Document Q&A workspace built with Next.js 16, Express 5, PostgreSQL (`pgvector`), Supabase Storage, and Firebase Auth.
+- Indexes uploaded PDFs asynchronously via a database-backed worker with SHA-256 deduplication.
+- Combines `pgvector` cosine similarity search with automatic fallback to PostgreSQL full-text search and delivers replies over SSE.
 
-#### [Disha AI](https://github.com/saahilpal/disha-ai)
-> **Chronic condition lifestyle health coach for hypertension & diabetes grounded in ICMR & NIN guidelines.**
+## Stack
 
-* **Full-Duplex Audio:** WebSocket streaming audio with client-side Voice Activity Detection (VAD) for natural turn-taking.
-* **RRF Hybrid Search:** Reciprocal Rank Fusion combining PostgreSQL `tsvector` full-text search and `pg_trgm` trigram fuzzy matching across clinical meal and biomarker databases.
-* **Deterministic Emergency Breaker:** Sub-millisecond Aho-Corasick pattern matcher detecting clinical red flags (hypertensive crisis, severe angina) to bypass LLM generation and redirect immediately to emergency care.
-* **Production Deployment:** Containerized FastAPI backend with Alpine NGINX reverse proxy.
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Backend & Web:** FastAPI, Express 5, Next.js 16, Node.js, NGINX, Docker
+- **Data & Search:** PostgreSQL (`pgvector`, `tsvector`, `pg_trgm`), SQLite (WAL), Redis
+- **Agents & Protocols:** Model Context Protocol (MCP), Tree-sitter AST, WebSockets, Server-Sent Events (SSE)
 
-#### [RAG-DOCAnalyzer](https://github.com/saahilpal/RAG-DOCAnalyzer)
-> **Full-stack technical document analysis platform with vector semantic retrieval.**
+## Chess
 
-* **pgvector HNSW Search:** Cosine similarity retrieval (`vector_cosine_ops`) paired with an automatic fallback circuit to PostgreSQL full-text search when embedding models degrade.
-* **Deduplicated Ingestion:** Asynchronous database-driven worker queue for PDF processing with SHA-256 hash deduplication and page-level chunking.
-* **Streaming Architecture:** Real-time Server-Sent Events (SSE) streaming responses from Next.js 16 frontend through Express 5 API.
-
----
-
-### 🧰 Tech I Work With
-
-| Layer | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, SQL (PostgreSQL, SQLite), JavaScript |
-| **Backends & Systems** | FastAPI, Express 5, Next.js 16, Node.js, Alpine NGINX, Docker Compose |
-| **Databases & Search** | PostgreSQL 17 (`pgvector`, `tsvector`, `pg_trgm`), SQLite (WAL, FTS5), Redis |
-| **AI & Eval Engines** | Model Context Protocol (MCP), Tree-sitter AST, Paired Hypothesis Testing (McNemar, Wilcoxon, Bootstrap) |
-| **Protocols & Telemetry** | WebSocket full-duplex, Server-Sent Events (SSE), OpenTelemetry / Jaeger |
-
----
-
-### ♟️ Off the Clock
-
-When I'm not writing code or reading about distributed backends, I usually play blitz on Chess.com. Here is my live telemetry synced daily:
+When I'm not coding, I play blitz on [Chess.com](https://www.chess.com/member/sahill17):
 
 <div align="center">
   <a href="https://www.chess.com/member/sahill17">
-    <img src="assets/chess-card.svg" alt="Sahil Pal — Chess.com Live Telemetry" width="100%" />
+    <img src="assets/chess-card.svg" alt="Sahil Pal — Chess.com stats" width="100%" />
   </a>
 </div>
-
----
-
-### 📬 Connect
-
-* **Portfolio:** [sahil-pal-portfolio-d147.vercel.app](https://sahil-pal-portfolio-d147.vercel.app/)
-* **GitHub:** [saahilpal](https://github.com/saahilpal)
-* **LinkedIn:** [sahiilpal](https://linkedin.com/in/sahiilpal)
-* **Hugging Face:** [saahilpal17](https://huggingface.co/saahilpal17)
-* **Chess.com:** [sahill17](https://www.chess.com/member/sahill17)
-* **Email:** [sahil.sp.sp.2003@gmail.com](mailto:sahil.sp.sp.2003@gmail.com)
